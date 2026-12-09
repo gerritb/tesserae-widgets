@@ -2601,9 +2601,9 @@
         "overhead_scene"
       ],
       "release": {
-        "version": "0.14.2-local.2",
-        "tarball_url": "https://github.com/gerritb/tesserae-widget-overhead/archive/refs/tags/v0.14.2-local.2.tar.gz",
-        "sha256": "639375e44952b5d055b5b127ea652178f77b3f42e3b3c0f73dae5329f53431fb"
+        "version": "0.14.2-local.3",
+        "tarball_url": "https://github.com/gerritb/tesserae-widget-overhead/archive/refs/tags/v0.14.2-local.3.tar.gz",
+        "sha256": "23d7aa16317029180c010a9f5b8bb6c4b954e6663da08d71185f5b749f6b4945"
       },
       "source": "https://github.com/gerritb/tesserae-widget-overhead",
       "tesserae_min": "0.463.0"
